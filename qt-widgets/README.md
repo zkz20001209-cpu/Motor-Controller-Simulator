@@ -2,6 +2,8 @@
 
 使用 C++ 和 Qt Widgets 开发的八轴电机控制模拟器。通过一个窗口切换轴号、发送运动指令并查看各轴状态。
 
+**前一版：C++17 命令行版（V1.0）** · [查看源码](../main.cpp) · [编译和操作说明](../docs/console.md)
+
 ![MotorSimulatorQt 运行界面，1 号轴正向移动至 500 步](docs/motion.png)
 
 ## 功能
