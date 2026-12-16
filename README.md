@@ -7,7 +7,7 @@
 | 版本 | 开发内容 | 查看代码 |
 | --- | --- | --- |
 | V1.0 · C++ 命令行版 | 用 `AxisStatus` 结构体和数组管理八个轴，通过菜单切换轴号，完成回零、正反向定步移动、软件限位和报警处理。 | [命令行源码](main.cpp) · [编译和操作说明](docs/console.md) |
-| V2.0 · Qt Widgets 版 | 将命令行交互扩展为桌面界面，在同一窗口切换轴号、发送模拟运动指令并查看状态。移动前校验使能、回零、报警和软限位，使用 Qt Test 验证关键流程。 | [Qt 版源码和运行说明](qt-widgets/) · [验收测试](qt-widgets/tests/acceptance.cpp) |
+| V2.0 · Qt Widgets 版 | 将命令行交互扩展为桌面界面，在同一窗口切换轴号、发送模拟运动指令并查看状态。移动前校验使能、回零、报警和软限位，使用 Qt Test 验证关键流程。 | [Qt 版源码和运行说明](https://github.com/zkz20001209-cpu/Motor-Controller-Simulator/tree/main/qt-widgets) · [验收测试](qt-widgets/tests/acceptance.cpp) |
 
 ## Qt 版运行界面
 
