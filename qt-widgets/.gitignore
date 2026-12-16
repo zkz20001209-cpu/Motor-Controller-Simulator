@@ -1,0 +1,5 @@
+/build*/
+/acceptance-results/
+/.qtcreator/
+*.user
+*.user.*
